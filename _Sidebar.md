@@ -4,9 +4,11 @@
 
 [O](Glossary%3A-%5BO%5D)-[P](Glossary%3A-%5BP%5D)-[Q](Glossary%3A-%5BQ%5D)-[R](Glossary%3A-%5BR%5D)-[S](Glossary%3A-%5BS%5D)-[T](Glossary%3A-%5BT%5D)-[U](Glossary%3A-%5BU%5D)-[V](Glossary%3A-%5BV%5D)-[W](Glossary%3A-%5BW%5D)-[X](Glossary%3A-%5BX%5D)-[Y](Glossary%3A-%5BY%5D)-[Z](Glossary%3A-%5BZ%5D)
 
-# Documentos de Negócio
+# Documentos de Design
 
 [Documento de Arquitetura](Documento de Arquitetura)
+
+# Documentos de Negócio
 
 [Documento de Visão](Documento de Visão)
 
