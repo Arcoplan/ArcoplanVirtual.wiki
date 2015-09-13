@@ -6,4 +6,4 @@
 
 # Business Documents
 
-[Business Rules](Business-Rules)
+[Documento de Arquitetura](Documento de Arquitetura)
