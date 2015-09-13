@@ -17,7 +17,7 @@ Este documento possui referência a outros artefatos que descrevem o sistema da 
 
 # Visão Geral 
 
-Este documento descreve os limites da arquitetura do sistema Arcoplan Virtual, que será uma aplicação voltada para auxíliar as necessidades da empresa arcoplan. Logo neste documento será apresentado na sessão 2: representação da arquitetura, que é o modelo de arquitetura padrão que será seguido para o desenvolvimento do sistema. Na sessão 3: Metas e Restrições de Arquitetura irá ser apresentado os requisitos não funcionais do software que irão impactar os objetivos da arquitetura do projeto. Na sessão 4: Visão dos casos de uso, será apresentado  o diagrama de caso de uso do projeto de forma simplificada, para entender mais sobre cada caso de uso se tem a necessidade de selecionar o caso de uso que o leitor será redirecionado. Na sessão 5: Visão lógica é apresentada como será trabalhado a arquitetura da aplicação bem como a divisão dos pacotes.   Na sessão 6: Visão dos Processos. Na sessão 7 Visão de implantação, Na sessão 8: Visão de implementação. Na Sessão 9: Visão de dados. Na sessão 10: Tamanho e desempenho e na Sessão 11: Qualidade.
+Este documento descreve os limites da arquitetura do sistema Arcoplan Virtual, que será uma aplicação voltada para auxíliar as necessidades da empresa arcoplan. Logo neste documento será apresentado na sessão 2: **Representação da arquitetura**, que é o modelo de arquitetura padrão que será seguido para o desenvolvimento do sistema. Na sessão 3: **Metas e Restrições de Arquitetura** irá ser apresentado os requisitos não funcionais do software que irão impactar os objetivos da arquitetura do projeto. Na sessão 4: **Visão dos casos de uso**, será apresentado  o diagrama de caso de uso do projeto de forma simplificada, para entender mais sobre cada caso de uso se tem a necessidade de selecionar o caso de uso que o leitor será redirecionado. Na sessão 5: **Visão lógica** é apresentada como será trabalhado a arquitetura da aplicação bem como a divisão dos pacotes.   Na sessão 6: Visão dos Processos. Na sessão 7 Visão de implantação, Na sessão 8: **Visão de implementação**. Na Sessão 9: **Visão de dados**. Na sessão 10: **Tamanho e desempenho** e na Sessão 11: **Qualidade**.
 
 ## Representação da Arquitetura
 
@@ -35,7 +35,7 @@ A imagem a seguir apresenta como cada camada se comunica.
 
 # Metas e Restrições da Arquitetura
 
-Os requisitos não funcionais estão documentados na <Link da especificação suplementar> eles definem os limites do sistema que afetam de forma direta a arquitetura do sistema.
+Os requisitos não funcionais estão documentados na [Especificação Suplementar](https://github.com/Arcoplan/ArcoplanVirtual/wiki/Especifica%C3%A7%C3%A3o-Suplementar) eles definem os limites do sistema que afetam de forma direta a arquitetura do sistema.
 
 # Visão dos Casos de Uso
 
