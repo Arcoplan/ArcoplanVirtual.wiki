@@ -11,6 +11,8 @@ A Tabela a seguir apresenta os dados do compartilhamento de produto que devem se
 
 ---
 
+#### Outras Regras de Negócio:
+
 > RN01: [Validação de Dados do Produto](Regra-de-Negócio%3A-%5B01%5D)
 
 > RN02: [Validação do upload de imagens](Regra-de-Negócio%3A-%5B02%5D)
