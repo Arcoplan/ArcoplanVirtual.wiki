@@ -17,7 +17,17 @@ Este documento possui referência a outros artefatos que descrevem o sistema da 
 
 # Visão Geral 
 
-Este documento descreve os limites da arquitetura do sistema Arcoplan Virtual, que será uma aplicação voltada para auxíliar as necessidades da empresa arcoplan. Logo neste documento será apresentado na sessão 2: **Representação da arquitetura**, que é o modelo de arquitetura padrão que será seguido para o desenvolvimento do sistema. Na sessão 3: **Metas e Restrições de Arquitetura** irá ser apresentado os requisitos não funcionais do software que irão impactar os objetivos da arquitetura do projeto. Na sessão 4: **Visão dos casos de uso**, será apresentado  o diagrama de caso de uso do projeto de forma simplificada, para entender mais sobre cada caso de uso se tem a necessidade de selecionar o caso de uso que o leitor será redirecionado. Na sessão 5: **Visão lógica** é apresentada como será trabalhado a arquitetura da aplicação bem como a divisão dos pacotes.   Na sessão 6: Visão dos Processos. Na sessão 7 Visão de implantação, Na sessão 8: **Visão de implementação**. Na Sessão 9: **Visão de dados**. Na sessão 10: **Tamanho e desempenho** e na Sessão 11: **Qualidade**.
+Este documento descreve os limites da arquitetura do sistema Arcoplan Virtual, que será uma aplicação voltada para auxiliar as necessidades da empresa Arcoplan.
+
+### Este documento está organizado em seções, que estão dispostas da seguinte maneira (Ocultando-se a presente seção):
+
+**Representação da arquitetura** - Esta seção apresenta o modelo de arquitetura padrão que será seguido para o desenvolvimento do sistema.
+
+**Metas e Restrições de Arquitetura** - Esta seção apresenta os requisitos não funcionais do software que irão impactar os objetivos da arquitetura do projeto.
+
+**Visão dos casos de uso** - Esta seção apresenta o diagrama de caso de uso do projeto de forma simplificada, para entender mais sobre cada caso de uso se tem a necessidade de selecionar o caso de uso que o leitor será redirecionado.
+
+**Visão lógica** - Esta seção apresenta como será trabalhado a arquitetura da aplicação bem como a divisão dos pacotes.
 
 ## Representação da Arquitetura
 
