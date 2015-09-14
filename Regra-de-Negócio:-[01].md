@@ -3,7 +3,7 @@
 A Tabela a seguir apresenta os dados do produto que devem ser validados.
 
 | Nome do Campo | Formato | Obrigatoriedade |
-| ------------- |:-------------:| -----:|
+| ------------- | ------------- | ----- |
 | Código | Uma sequência de 4 dígitos (0000) | Sim |
 | Tipo | Texto com, no máximo, 10 caracteres | Sim |
 | Nome | Texto com, no máximo, 30 caracteres | Sim |
