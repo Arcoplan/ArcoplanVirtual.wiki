@@ -1,6 +1,6 @@
 # Stylesheet and design document
 
-1) Names
+### 1) Names
 - Every variable must have their names in english;
 - Every branch, commit and issue must be written in english;
 - The variable names must be written on “mixedCase” rule, with significant names:
@@ -18,14 +18,14 @@
 
 ***
 
-2) Strings:
+### 2) Strings:
 - It must be used double quotation mark ("") instead of single quotation mark ('') in all possible cases:
 
           askClientName = "Escreva o nome do cliente: ";
 
 ***
 
-3) Parenthesis:
+### 3) Parenthesis:
 - It must be used on the following cases:
   1. Conditionals:
 
@@ -36,21 +36,21 @@
 
 ***
 
-4) Braces:
+### 4) Braces:
 - It must open the keys on the below line:
-  1. Conditionals:
+  #### 1. Conditionals:
 
           if (valueTotal == valueMonth and valueMonth == valueDay)
           {
             // Do Something
           }
-  2. In Functions:
+  #### 2. In Functions:
 
           float calculatesProfit(int days)
           {
             // Do Something Else
           }
-  3. In Classes:
+  #### 3. In Classes:
 
           class SchoolEnade
           {
@@ -59,31 +59,33 @@
 
 ***
 
-5) Spacing:
+### 5) Spacing:
 - It must be put a blank (' ') on the following cases:
-  1. Conditionals (after if and between the variables):
+  #### 1. Conditionals (after if and between the variables):
 
           if (schoolBase > schoolCompare)
-  2. Functions (between the parameters):
+  #### 2. Functions (between the parameters):
 
           cleanFields(allFields, personEnterprise)
-  3. When you use the character ‘&’ to indicate parameter passing by reference, it must be put ‘&’ along with the variable name:
+  #### 3. When you use the character ‘&’ to indicate parameter passing by reference, it must be put ‘&’ along with the variable name:
 
           void schoolDepartmentRanking(int &referenceVariable)
-   4. Comment:
+  #### 4. Comment:
 
        1. One line comment:
 
                 // This method is responsible to calculate ENADE's grades
+
        2. More than one line comment:
 
                 /* This method is responsible to show ENADE's grades
                  * with University's Name, University's City and
                  * University's State */
-   5. Math Operations:
 
-            1. (valueMonth * amountMonth) / (quantityEmployees)
-            2. (“The month value is” + valueMonth);
+  #### 5. Math Operations:
+
+       1. (valueMonth * amountMonth) / (quantityEmployees)
+       2. (“The month value is” + valueMonth);
 
 - It must not exist a blank character after parenthesis or double quotation mark:
 
@@ -91,7 +93,7 @@
 
 ***
 
-6) Line break
+#### 6) Line break
 - There should not be an extra line break between a function declaration and the begining of the code:
 
             if(quantityProduct == quantityStorage)
@@ -134,7 +136,7 @@
 
 ***
 
-7) Comments:
+#### 7) Comments:
 - Every function must have an explanatory comment block in english starting with ‘/*’ and ending with ‘*/’:
 
             /* This function calculates the profit
@@ -145,7 +147,7 @@
 
 ***
 
-8) Header:
+#### 8) Header:
 - Every file must have a header containing one line with the name of the file and another with the purpose of the file:
 
              /************************************************
