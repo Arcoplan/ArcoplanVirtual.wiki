@@ -5,6 +5,8 @@ As imagens presentes na aplicação devem obedecer ao formato “.png”.
 
 ---
 
+#### Outras Regras de Negócio:
+
 > RN01: [Validação de Dados do Produto](Regra-de-Negócio%3A-%5B01%5D)
 
 > RN03: [Validação de Comentário](Regra-de-Negócio%3A-%5B03%5D)
