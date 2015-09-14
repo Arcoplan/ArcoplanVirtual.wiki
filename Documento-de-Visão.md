@@ -30,7 +30,7 @@ Este documento fonecerá uma visão do ArcoplanVirtual, sistema este que será c
 ## Oportunidade de Negócios
 
 A crescente demanda por móveis planejados tem afetado no fortalecimento do mercado desse seguimento e influenciado no surgimento de cada vez mais estabelecimentos com o intuito de suprir essa demanda. Esse aumento de organizações leva a uma maior concorrência fazendo com que cada empresa tenha que procurar uma forma para se destacar.
-Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seus produtos através de uma interface amigável e interativa capaz de induzir o cliente a compra de um produto de um produto da empresa.
+Nesse contexto, o Arcoplan Virtual tem como proposta apresentar a Arcoplan e seus produtos através de uma interface amigável e interativa capaz de induzir o cliente à compra de um produto de um produto da empresa.
 
 ## Descrição do problema
 
