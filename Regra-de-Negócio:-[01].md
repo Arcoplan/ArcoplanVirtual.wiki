@@ -11,6 +11,8 @@ A Tabela a seguir apresenta os dados do produto que devem ser validados.
 
 ---
 
+#### Outras Regras de Negócio:
+
 > RN02: [Validação do upload de imagens](Regra-de-Negócio%3A-%5B02%5D)
 
 > RN03: [Validação de Comentário](Regra-de-Negócio%3A-%5B03%5D)
