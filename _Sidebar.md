@@ -16,8 +16,8 @@
 
 [Especificação Suplementar](Especificação Suplementar)
 
+[Folha de Estilo](Folha-de-Estilo)
+
 [Modelo de Casos de Uso](Modelo de Casos de Uso)
 
 [Regras de Negócio](Regras-de-Negócio)
-
-[Folha de Estilo](Folha-de-Estilo)
