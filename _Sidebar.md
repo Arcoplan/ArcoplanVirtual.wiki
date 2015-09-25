@@ -10,6 +10,8 @@
 
 # Documentos de Negócio
 
+[Contrato de Operações](Contrato-de-Operações)
+
 [Documento de Visão](Documento de Visão)
 
 [Especificação Suplementar](Especificação Suplementar)
