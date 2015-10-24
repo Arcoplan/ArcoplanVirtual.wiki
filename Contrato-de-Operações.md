@@ -11,7 +11,7 @@ retratar a interface publica do sistema considerando o sistema como um todo uma 
 
 ### 2.1.1. Fluxo Principal
 
-![US01 - Fluxo Principal](http://imgur.com/CEhf5Ex "US01 - Fluxo Principal")
+![US01 - Fluxo Principal](http://imgur.com/6W0edci)
 
 ### 2.1.1.1. Descrição das operações
 
