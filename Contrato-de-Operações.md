@@ -11,6 +11,8 @@ retratar a interface publica do sistema considerando o sistema como um todo uma 
 
 ### 2.1.1. Fluxo Principal
 
+![US01 - Fluxo Principal](http://imgur.com/CEhf5Ex "US01 - Fluxo Principal")
+
 ### 2.1.1.1. Descrição das operações
 
 ### 2.1.1.1.1. selecionaOpcaoCriarProduto
@@ -46,6 +48,8 @@ corretamente.
 * Um objeto Produto é criado.
 
 ### 2.1.2. Fluxo Alternativo 01
+
+![US01 - Fluxo Alternativo 1](http://imgur.com/MTDeiD7 "US01 - Fluxo Alternativo 1")
 
 ### 2.1.2.1. Descrição das operações
 
@@ -91,6 +95,8 @@ corretamente.
 
 ### 2.1.3. Fluxo Alternativo 02
 
+![US01 - Fluxo Alternativo 2](http://imgur.com/NxFsgxT "US01 - Fluxo Alternativo 2")
+
 ### 2.1.3.1. Descrição das operações
 
 ### 2.1.3.1.1. selecionaOpcaoExclusaoProduto
@@ -124,6 +130,8 @@ corretamente.
 * O produto escolhido é excluído.
 
 ### 2.1.4. Fluxo Alternativo 03
+
+![US01 - Fluxo Alternativo 3](http://imgur.com/mRN6LPF "US01 - Fluxo Alternativo 3")
 
 ### 2.1.4.1. Descrição das operações
 
