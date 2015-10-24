@@ -1,1 +1,10 @@
-asdfasdf
+### Este documento tem a finalidade de apresentar o significado das palavras ou expressões encontradas neste repositório.
+## [A](https://github.com/Arcoplan/ArcoplanVirtual/wiki/Glossary%3A-%5BA%5D)
+## [B](https://github.com/Arcoplan/ArcoplanVirtual/wiki/Glossary%3A-%5BB%5D)
+## [C](https://github.com/Arcoplan/ArcoplanVirtual/wiki/Glossary%3A-%5BC%5D)
+## [D](https://github.com/Arcoplan/ArcoplanVirtual/wiki/Glossary%3A-%5BD%5D)
+## [E](https://github.com/Arcoplan/ArcoplanVirtual/wiki/Glossary%3A-%5BE%5D)
+## [H](https://github.com/Arcoplan/ArcoplanVirtual/wiki/Glossary%3A-%5BH%5D)
+## [L](https://github.com/Arcoplan/ArcoplanVirtual/wiki/Glossary%3A-%5BL%5D)
+## [Q](https://github.com/Arcoplan/ArcoplanVirtual/wiki/Glossary%3A-%5BQ%5D)
+## [S](https://github.com/Arcoplan/ArcoplanVirtual/wiki/Glossary%3A-%5BS%5D)
