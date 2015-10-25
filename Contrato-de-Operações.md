@@ -11,7 +11,7 @@ retratar a interface publica do sistema considerando o sistema como um todo uma 
 
 ### 2.1.1. Fluxo Principal
 
-![US01 - Fluxo Principal](http://imgur.com/6W0edci)
+![US01 - Fluxo Principal](http://imgur.com/6W0edci.png)
 
 ### 2.1.1.1. Descrição das operações
 
@@ -49,7 +49,7 @@ corretamente.
 
 ### 2.1.2. Fluxo Alternativo 01
 
-![US01 - Fluxo Alternativo 1](http://imgur.com/MTDeiD7 "US01 - Fluxo Alternativo 1")
+![US01 - Fluxo Alternativo 1](http://imgur.com/MTDeiD7.png)
 
 ### 2.1.2.1. Descrição das operações
 
@@ -95,7 +95,7 @@ corretamente.
 
 ### 2.1.3. Fluxo Alternativo 02
 
-![US01 - Fluxo Alternativo 2](http://imgur.com/NxFsgxT "US01 - Fluxo Alternativo 2")
+![US01 - Fluxo Alternativo 2](http://imgur.com/NxFsgxT.png)
 
 ### 2.1.3.1. Descrição das operações
 
@@ -131,7 +131,7 @@ corretamente.
 
 ### 2.1.4. Fluxo Alternativo 03
 
-![US01 - Fluxo Alternativo 3](http://imgur.com/mRN6LPF "US01 - Fluxo Alternativo 3")
+![US01 - Fluxo Alternativo 3](http://imgur.com/mRN6LPF.png)
 
 ### 2.1.4.1. Descrição das operações
 
