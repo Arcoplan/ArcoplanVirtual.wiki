@@ -70,12 +70,14 @@ de pacotes.
 
 ## Visão Geral
 
-(MODELO DESIGN)
+![](http://imgur.com/1xJO8BN.png)
 
-A Figura{id_figura} acima ilustra o modelo de design arquitetural da aplicação Arcoplan Virtual. A estruturação dos pacotes se dá a partir do padrão MVC (Model-View-Controller), já apresentado nas seções anteriores, sendo View, Controller e Model pacotes de nível superior, dispostos hierarquicamente, que servem como “pilares” arquiteturais. 
+A Figura acima ilustra o modelo de design arquitetural da aplicação Arcoplan Virtual. A estruturação dos pacotes se dá a partir do padrão MVC (Model-View-Controller), já apresentado nas seções anteriores, sendo View, Controller e Model pacotes de nível superior, dispostos hierarquicamente, que servem como “pilares” arquiteturais. 
 O funcionamento da aplicação se dará da seguinte forma: O cliente irá interagir com a camada View, que por sua vez enviará uma requisição por meio do navegador(Browser) para uma Controller especifica que manipulará dados (advindos da Base de dados) de um objeto da camada Model, processando-os e retornando para a View o resultado da operação requisitada pelo cliente.
 
 ## Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+
+![](http://imgur.com/wK93PoB.png)
 
 Nesta seção são descritos os sub-pacotes e classes que compõem os pacotes de nível superior ilutrados na Figura{id_figura} acima.
 
