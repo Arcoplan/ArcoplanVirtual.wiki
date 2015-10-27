@@ -29,5 +29,3 @@
 # Padrões de Projeto
 
 ## [GoF](GoF)
-
-## [GRASP](GRASP)
