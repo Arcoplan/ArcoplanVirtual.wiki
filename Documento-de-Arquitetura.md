@@ -63,3 +63,38 @@ O sistema é composto pelos casos de uso apresentados na imagem a cima, cada qua
 <LINK MANTER CATÁLOGO DE PRODUTOS>
 
 # Visão lógica
+
+Nesta seção estão representados os subsistemas e pacotes que constituem o modelo de
+design do Arcoplan Virtual, e também, sua decomposição em termos de camadas e hierarquia
+de pacotes.
+
+## Visão Geral
+
+(MODELO DESIGN)
+
+A Figura{id_figura} acima ilustra o modelo de design arquitetural da aplicação Arcoplan Virtual. A estruturação dos pacotes se dá a partir do padrão MVC (Model-View-Controller), já apresentado nas seções anteriores, sendo View, Controller e Model pacotes de nível superior, dispostos hierarquicamente, que servem como “pilares” arquiteturais. 
+O funcionamento da aplicação se dará da seguinte forma: O cliente irá interagir com a camada View, que por sua vez enviará uma requisição por meio do navegador(Browser) para uma Controller especifica que manipulará dados (advindos da Base de dados) de um objeto da camada Model, processando-os e retornando para a View o resultado da operação requisitada pelo cliente.
+
+## Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+
+Nesta seção são descritos os sub-pacotes e classes que compõem os pacotes de nível superior ilutrados na Figura{id_figura} acima.
+
+### View
+A View é composta por três sub-pacotes: JSP, CSS e JavaScript.
+
+O sub-pacote JSP(JavaServer Pages) é responsável por manter as páginas web baseadas em HTML e XML, separando estes documentos do código Java.
+
+No sub-pacote CSS(Cascading Style Sheets) estão dispostos os arquivos responsáveis por definir a apresentação da páginas web presentes no JSP, funcionando como uma folha de estilo.
+
+
+Já no JavaScript estão dispotos os scripts que são executados do lado do cliente(client-side) pelos navegadores web e que alterão o conteúdo do documento exibido dinamicamente. 
+
+### Controller
+A Controller é composta por: Servelet.
+
+No sub-pacote Servelet estão os arquivos responsáveis por estender as funcionalidades de um servidor. Os arquivos Servelet recebem as requisições do cliente e os redirecionam para uma classe Controller, que por sua vez processa as informações e as repassa novamente ao cliente por meio da View.
+
+### Model
+A Controller é composta por: DAO e classes de Modelo
+
+O sub-pacote DAO( Data Access Object) contém os arquivos que irão realizar todas as funcionalidades de banco de dados, tais como obter as conexões, mapear objetos Java para tipos de dados SQL ou executar comandos SQL. Os arquivos da DAO se comunicam com as classe Model persistindo seu estado na Base de dados.
