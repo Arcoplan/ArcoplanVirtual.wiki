@@ -5,7 +5,7 @@ conjunto de operações de um cenário de um caso de uso, dos principais casos d
 retratar a interface publica do sistema considerando o sistema como um todo uma classe
 “sistema”.
 
-# 2. US01 - MANTER CATÁLOGO DE PRODUTOS
+# 2. UC01 - MANTER PRODUTO
 
 ## 2.1. Diagramas de Sequência de Sistema
 
