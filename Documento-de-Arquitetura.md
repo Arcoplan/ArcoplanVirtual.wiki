@@ -19,7 +19,7 @@ Este documento possui referência a outros artefatos que descrevem o sistema da 
 
 Este documento descreve os limites da arquitetura do sistema Arcoplan Virtual, que será uma aplicação voltada para auxiliar as necessidades da empresa Arcoplan.
 
-### Este documento está organizado em seções, que estão dispostas da seguinte maneira (Ocultando-se a presente seção):
+#### Este documento está organizado em seções, que estão dispostas da seguinte maneira (Ocultando-se a presente seção):
 
 **Representação da arquitetura** - Esta seção apresenta o modelo de arquitetura padrão que será seguido para o desenvolvimento do sistema.
 
