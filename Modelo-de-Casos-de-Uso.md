@@ -27,21 +27,21 @@ O modelo de casos de uso é um modelo das funções pretendidas do sistema e seu
 
 # Especificação dos casos de uso
 
-## UC01 - MANTER CATÁLOGO DE PRODUTOS
+## UC01 - MANTER PRODUTO
 
-* **Descrição:** Esse caso de uso é destinado ao administrador da aplicação que poderá desfrutar de criar, atualizar, visualizar e excluir o catálogo de produtos.
+* **Descrição:** Esse caso de uso é destinado ao administrador da aplicação que poderá desfrutar de criar, atualizar, visualizar e excluir produtos.
 
 * **Ator principal:** Ator 01.
 
 * **Fluxo de Eventos**
 
-  * **Fluxo Principal:** Este caso de uso é iniciado quando o Administrador escolhe a opção de gerenciar catálogo.
+  * **Fluxo Principal:** Este caso de uso é iniciado quando o Administrador escolhe a opção de cadastrar produto.
 
       Nesta página haverão as seguintes opções:
-        * Cadastrar novo produto 
-        * Alterar Produto [FA01]
-        * Excluir Produto [FA02]
-        * Ver lista de Produtos [FA03]
+        * Criar produto 
+        * Visualizar listagem de Produtos [FA01]
+        * Atualizar Produto [FA02]
+        * Excluir Produto [FA03]
 
   1. O Administrador seleciona a opção: Cadastrar novo produto.
   2. O sistema solicita o preenchimento dos dados do produto. [RN01]
@@ -52,8 +52,15 @@ O modelo de casos de uso é um modelo das funções pretendidas do sistema e seu
   7. O caso de uso é encerrado. 
 
   * **Fluxos alternativos:**
+
+    * **[FA01] Visualizar listagem de Produtos**
+
+      1. O Administrador seleciona a opção: Visualizar listagem de Produtos.
+      2. O sistema exibe uma lista com todos os produto disponíveis.
+      3. O Administrador, ao clicar em um produto, poderá alterar ou excluir um produto. [FA02][FA03]
+      4. O caso de uso é encerrado.
     
-    * **[FA01] Alterar produto**
+    * **[FA02] Atualizar produto**
   
       1. O Administrador seleciona a opção: Alterar um produto.
       2. O sistema exibe uma lista com todos os produtos disponíveis.
@@ -63,7 +70,7 @@ O modelo de casos de uso é um modelo das funções pretendidas do sistema e seu
       6. O sistema apresenta uma mensagem de confirmação da alteração.
       7. O caso de uso é encerrado.
 
-    * **[FA02] Excluir produto**
+    * **[FA03] Excluir produto**
 
       1. O Administrador seleciona a opção: Excluir um produto.
       2. O sistema exibe uma lista com todos os produtos disponíveis.
@@ -72,13 +79,6 @@ O modelo de casos de uso é um modelo das funções pretendidas do sistema e seu
       5. O administrador confirma a solicitação da exclusão.
       6. O sistema exibe uma mensagem confirmando a exclusão do produto.
       7. O caso de uso é encerrado.
-
-    * **[FA03] Ver lista de produtos**
-
-      1. O Administrador seleciona a opção: Ver a lista de produtos.
-      2. O sistema exibe uma lista com todos os produto disponíveis.
-      3. O Administrador, ao clicar em um produto, poderá alterar ou excluir um produto. [FA01][FA02]
-      4. O caso de uso é encerrado.
 
 # Regras de Negócio
 
