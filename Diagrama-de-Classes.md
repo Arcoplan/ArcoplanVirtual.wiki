@@ -2,10 +2,8 @@ Este documento foi criado com a finalidade de apresentar a evolução do Diagram
 
 ## Versão 0.1
 
-
-
-## Versão 0.2
-
-
+![](http://imgur.com/O6HhuAm.png)
 
 ## Versão 1.0
+
+![](http://imgur.com/ZcjVfzz.png)
