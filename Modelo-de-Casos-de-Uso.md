@@ -13,7 +13,7 @@ O modelo de casos de uso é um modelo das funções pretendidas do sistema e seu
 
 | ID | UC |
 | ------------- | ------------- |
-| UC01 | Manter catálogo |
+| UC01 | Manter produto |
 | UC02 | Visualizar Catálogo de serviços |
 | UC03 | Solicitar visita técnica |
 | UC04 | Solicitar visita de manutenção |
