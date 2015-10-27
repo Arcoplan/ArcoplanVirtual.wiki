@@ -8,6 +8,8 @@
 
 ## Diagramas - Evolução
 
+[Diagrama de Classes](Diagrama-de-Classes)
+
 # Documentos de Negócio
 
 [Contrato de Operações](Contrato-de-Operações)
