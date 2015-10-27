@@ -12,5 +12,5 @@ Este documento foi criado com a finalidade de apresentar a evolução do Diagram
 
 ## UC01 - FLuxo Alternativo 3: Excluir Produto
 
-![](http://imgur.com/W5sDaOY.png)
+![](http://imgur.com/oNa8hxT.png)
 
