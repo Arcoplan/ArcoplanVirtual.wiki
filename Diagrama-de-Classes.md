@@ -8,6 +8,6 @@ Este documento foi criado com a finalidade de apresentar a evolução do Diagram
 
 ![](http://imgur.com/ZcjVfzz.png)
 
-## Versão 1.0
+## Versão 1.1
 
 ![](http://imgur.com/9SqdsMM.png)
