@@ -40,20 +40,17 @@
 - It must open the keys on the below line:
   #### 1. Conditionals:
 
-          if (valueTotal == valueMonth and valueMonth == valueDay)
-          {
+          if (valueTotal == valueMonth and valueMonth == valueDay) {
             // Do Something
           }
   #### 2. In Functions:
 
-          float calculatesProfit(int days)
-          {
+          float calculatesProfit(int days) {
             // Do Something Else
           }
   #### 3. In Classes:
 
-          class SchoolEnade
-          {
+          class SchoolEnade {
             // To Do
           }
 
@@ -96,19 +93,16 @@
 #### 6) Line break
 - There should not be an extra line break between a function declaration and the begining of the code:
 
-            if(quantityProduct == quantityStorage)
-            {
+            if(quantityProduct == quantityStorage) {
                // ToDo
             }
 - There should be an extra line break between programming blocks:
 
-            for(estado = 0; estado < numeroEstadosPais; estado = estado + 1)
-            {
+            for(estado = 0; estado < numeroEstadosPais; estado = estado + 1) {
                 // ToDo
             }
 
-            for(escola = 0; escola < numeroEscolaEstado; escola = escola + 1)
-            {
+            for(escola = 0; escola < numeroEscolaEstado; escola = escola + 1) {
                // ToDo
             }
 - There should be a line break between the parameters of the builders:
@@ -117,8 +111,7 @@
                           String cpf,
                           String telephone,
                           String age,
-                          Address address)
-            {
+                          Address address) {
                // Constructor
             }
 - There should be a line break after the header of a class
@@ -128,8 +121,7 @@
            * Purpose: Main menu of the program.
            **********************************************************/
 
-          public class GestaoEmpresa
-          {
+          public class GestaoEmpresa {
              // Class declaration
           }
 
