@@ -34,3 +34,25 @@ Código da [ConnectionFactory](https://github.com/Arcoplan/ArcoplanVirtual/blob/
 		    return con;
     	}
     }
+
+---
+
+## Composite
+Este padrão nos permite tratar objetos individuais e objetos compostos da mesma maneira.
+    
+Dentro do projeto, foi utilizado o padrão Composite para a criação de Ambientes (cozinha, sala, banheiro) levando em consideração que os mesmos são produtos (podem ser encomendados por clientes) mas também são compostos de produtos (armários, cadeiras, entre outros).
+
+Abaixo, o a parte do Diagrama de Classes onde se encontra modelado o Composite.
+
+![](http://imgur.com/VwunK0v.png)
+
+---
+
+## Strategy
+Este padrão serve para “definir uma família de algoritmos, encapsular cada uma delas e torná-las intercambiáveis. Strategy permite que o algoritmo varie independentemente dos clientes que o utilizam” (como definido no livro do GoF).
+    
+Dentro do projeto, foi utilizado o padrão Strategy para o contexto de tipo de pessoa: Física ou Jurídica.
+
+Abaixo, o a parte do Diagrama de Classes onde se encontra modelado o Strategy.
+
+![](http://imgur.com/iWWqWNg.png)
